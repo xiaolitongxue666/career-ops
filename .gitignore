@@ -32,3 +32,15 @@ node_modules/
 .claude/settings.local.json
 .claude/memory/
 career-dashboard
+
+# agent-config gitignore gate
+graphify-out/
+.claude-mem/
+__pycache__/
+*.pyc
+temp_args.json
+ERROR.md
+%SystemDrive%/
+%USERPROFILE%/
+Thumbs.db
+.project-memory-backups/
